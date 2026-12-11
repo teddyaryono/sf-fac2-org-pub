@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=https://d1qu89l2s0esh3.cloudfront.net/schemas/factory.v1/factory.schema.json
+apiVersion: factory/v1
+kind: Factory
+metadata:
+  name: factory
+spec:
+  settings:
+    notifyEmail: sf-fac2-pub@example.com

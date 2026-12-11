@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=https://d1qu89l2s0esh3.cloudfront.net/schemas/factory.v1/skill.schema.json
+apiVersion: factory/v1
+kind: Skill
+metadata:
+  name: pub-style
+spec:
+  body: Public repo skill (fac2 test).

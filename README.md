@@ -1,2 +1,3 @@
-# sf-fac2-org-pub
-Software Factory fac2 staging test: public factory repo (refusal check)
+# fac2 R4 staging test factory repo
+
+Test data only (example.com emails).

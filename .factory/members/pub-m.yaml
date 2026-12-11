@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=https://d1qu89l2s0esh3.cloudfront.net/schemas/factory.v1/member.schema.json
+apiVersion: factory/v1
+kind: Member
+metadata:
+  name: pub-m
+spec:
+  email: sf-fac2-pub@example.com
+  factoryRole: viewers
